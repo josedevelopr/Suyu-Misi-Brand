@@ -1,0 +1,7 @@
+# Exploraciones, versiones anteriores y artes de trabajo (solo en local)
+/archivo/
+
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
