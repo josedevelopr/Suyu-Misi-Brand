@@ -5,6 +5,7 @@ import tituloWoff2 from '@fontsource/titan-one/files/titan-one-latin-400-normal.
 import '../styles/global.css';
 
 const beta = 'https://misidpukllay.pages.dev';
+const fiesta = 'https://1minutoparalafiesta.pages.dev';
 const caras = [
   ['neutro', 'Ajá'], ['inocente', 'Yo no fui'], ['sospecha', 'Sospecha'], ['plan', 'Tiene un plan'], ['burla', 'Burla'],
   ['feliz', 'Contento'], ['fan', 'Fan'], ['foco', 'Concentrado'], ['roche', 'Roche'], ['llanto', 'Llanto'],
@@ -18,7 +19,7 @@ const inicial = 'plan';
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Suyu Misi: videojuegos y apps hechos en Lima</title>
-    <meta name="description" content="Suyu Misi es un estudio independiente de Lima que hace videojuegos y aplicaciones. Prueba la beta de MisiDpukllay y conoce a Misi y Nalay." />
+    <meta name="description" content="Suyu Misi es un estudio independiente de Lima que hace videojuegos y aplicaciones. Prueba la beta de MisiDpukllay, juega 1 Minuto para la Fiesta y conoce a Misi y Nalay." />
     <link rel="preload" href={tituloWoff2} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -72,7 +73,14 @@ const inicial = 'plan';
         <h2 class="grande">MisiDpukllay</h2>
         <div class="texto">
           <p>Beta abierta, en el navegador</p>
-          <p class="bajada">Convierte tu idea de videojuego en un documento de diseño ordenado. Cincuenta reglas revisan qué le falta. No pide cuenta: tus ideas se guardan en tu navegador.</p>
+          <p class="bajada">Convierte tu idea de videojuego en un documento de diseño ordenado, con sus niveles. Cincuenta reglas revisan qué le falta antes de que programes una sola línea.</p>
+          <ul class="datos">
+            <li>Notas rápidas en un tablero de corcho, para la idea que llega en el bus</li>
+            <li>Importa una idea ya escrita, en zip o Markdown</li>
+            <li>Tutorial con Misi, paso a paso y sin manual aburrido</li>
+            <li>En beta, hasta 15 proyectos por biblioteca</li>
+            <li>Sin cuenta: tus ideas se guardan en tu navegador</li>
+          </ul>
           <a class="boton" href={beta}>Abrir la beta</a>
         </div>
         <div class="ventana">
@@ -84,10 +92,26 @@ const inicial = 'plan';
       <section class="cartel carrera">
         <h2 class="grande">Top Car Racing</h2>
         <div class="texto">
-          <p class="bajada">Carreras arcade en 3D para el navegador. La primera versión apunta a seis autos, dos circuitos y cinco rivales con pocas ganas de perder.</p>
-          <p class="bajada"><strong>En desarrollo.</strong> Todavía no se puede jugar. Mientras tanto, Misi calienta.</p>
+          <p class="bajada">Carreras arcade en 3D para el navegador. La primera versión apunta a seis autos, seis participantes por carrera y cinco rivales con pocas ganas de perder.</p>
+          <p class="bajada">Dos circuitos en construcción: <strong>Pacific Coast</strong>, costa y sol de mediodía, y <strong>Red Canyon</strong>, cañón rojo con atajo. En pista hay nitro, escudo y botiquín que repara el auto en movimiento, porque parar a llorar no es una estrategia.</p>
+          <p class="bajada">El campeonato da puntos y también dinero para mejoras. <strong>En desarrollo:</strong> todavía no se puede jugar y no prometemos fecha. Mientras tanto, Misi calienta.</p>
         </div>
         <div class="pista"><canvas data-sprite="correr" data-fijo="2" role="img" aria-label="Misi corriendo por la pista"></canvas></div>
+      </section>
+
+      <section class="cartel fiesta">
+        <h2 class="grande">1 Minuto para la Fiesta</h2>
+        <div class="texto">
+          <p>Publicado, en el navegador</p>
+          <p class="bajada">Tienes 60 segundos para recolectar todo lo que puedas y, con eso, preparar una fiesta sorpresa sin que la cumpleañera se entere. Siete roomies, trece objetos, minijuegos y decisiones que se toman como mensajes de chat, como en la vida real.</p>
+          <ul class="datos">
+            <li>Elige a tu protagonista entre los siete roomies</li>
+            <li>Recolección contrarreloj y gestión de la fiesta</li>
+            <li>Minijuegos para practicar y finales alternativos</li>
+            <li>Con amigos, el celular puede ser tu mando</li>
+          </ul>
+          <a class="boton" href={fiesta}>Jugar ahora</a>
+        </div>
       </section>
 
       <section class="cartel lab" id="lab">
@@ -126,7 +150,7 @@ const inicial = 'plan';
         <div class="texto">
           <h2 class="medio">Hecho en Lima, con un gato asomado</h2>
           <p class="bajada"><i lang="qu">Misi</i> es gato en quechua. El destello es de donde se asoma, y así trabajamos: aparecer, probar y publicar.</p>
-          <p class="bajada">Mezclamos técnica limpia, oficio manual y gráfica popular peruana. Antes hicimos «1 Minuto para la Fiesta».</p>
+          <p class="bajada">Mezclamos técnica limpia, oficio manual y gráfica popular peruana. Lo publicado lleva Suyu Misi; lo que aún se ensaya, Suyu Misi Lab.</p>
           <p class="bajada">Nos encuentras como <strong>@suyu_misi_lab</strong>.</p>
         </div>
       </section>
