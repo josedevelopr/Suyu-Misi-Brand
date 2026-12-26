@@ -1,0 +1,156 @@
+---
+import '@fontsource/titan-one/latin-400.css';
+import '@fontsource-variable/lexend';
+import tituloWoff2 from '@fontsource/titan-one/files/titan-one-latin-400-normal.woff2?url';
+import '../styles/global.css';
+
+const beta = 'https://misidpukllay.pages.dev';
+const caras = [
+  ['neutro', 'Ajá'], ['inocente', 'Yo no fui'], ['sospecha', 'Sospecha'], ['plan', 'Tiene un plan'], ['burla', 'Burla'],
+  ['feliz', 'Contento'], ['fan', 'Fan'], ['foco', 'Concentrado'], ['roche', 'Roche'], ['llanto', 'Llanto'],
+  ['lunes', 'Lunes'], ['furia', 'Furia'], ['susto', 'Susto'], ['ko', 'KO'], ['sueno', 'Sueño'],
+];
+const inicial = 'plan';
+---
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Suyu Misi: videojuegos y apps hechos en Lima</title>
+    <meta name="description" content="Suyu Misi es un estudio independiente de Lima que hace videojuegos y aplicaciones. Prueba la beta de MisiDpukllay y conoce a Misi y Nalay." />
+    <link rel="preload" href={tituloWoff2} as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/favicon.ico" sizes="16x16 32x32 48x48" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="theme-color" content="#FDE105" />
+  </head>
+  <body>
+    <a class="saltar-al-contenido" href="#juegos">Ir a los juegos</a>
+
+    <div class="portada">
+      <header class="cabecera">
+        <a href="/" aria-label="Suyu Misi, inicio"><img src="/arte/lockup-chicha.svg" width="563" height="272" alt="Suyu Misi" /></a>
+        <nav aria-label="Principal">
+          <ul>
+            <li><a href="#juegos">Juegos</a></li>
+            <li><a href="#lab">Lab</a></li>
+            <li><a href="#gatos">Gatos</a></li>
+            <li><a href="#estudio">Estudio</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <h1><span>Hacemos juegos.</span> <span>El gato los prueba.</span></h1>
+      <div class="entrada">
+        <p class="bajada">Suyu Misi es un estudio independiente de Lima. Hacemos videojuegos y apps, y ya puedes usar la beta de MisiDpukllay. Siuuuu! digo Miau!</p>
+        <a class="boton" href={beta}>Abrir MisiDpukllay</a>
+      </div>
+
+      <section class="escena" aria-label="Minijuego de Misi">
+        <canvas role="img" aria-label="Misi, un gato negro con collar rojo y estrella verde"></canvas>
+        <button class="no-tocar" type="button" aria-label="No tocar (empieza el minijuego)">
+          <svg viewBox="0 0 160 190" aria-hidden="true">
+            <path class="domo" d="M30 50C30 20 52 4 80 4s50 16 50 46z" fill="#E61E1E" stroke="#121317" stroke-width="7" />
+            <path d="M24 66h112l-8 124H32z" fill="#fff" stroke="#121317" stroke-width="7" />
+            <rect x="8" y="46" width="144" height="24" rx="10" fill="#FDE105" stroke="#121317" stroke-width="7" />
+            <text x="80" y="118">NO</text><text x="80" y="146">TOCAR</text>
+          </svg>
+        </button>
+        <p class="ayuda" hidden>Salta con espacio o tocando.</p>
+        <p class="marcador" hidden></p>
+        <div class="fin" role="status" hidden>
+          <strong>Ya estaba así.</strong>
+          <p></p>
+          <button class="boton" type="button">Otra vez</button>
+        </div>
+      </section>
+    </div>
+
+    <main>
+      <section class="cartel beta" id="juegos">
+        <h2 class="grande">MisiDpukllay</h2>
+        <div class="texto">
+          <p>Beta abierta, en el navegador</p>
+          <p class="bajada">Convierte tu idea de videojuego en un documento de diseño ordenado. Cincuenta reglas revisan qué le falta. No pide cuenta: tus ideas se guardan en tu navegador.</p>
+          <a class="boton" href={beta}>Abrir la beta</a>
+        </div>
+        <div class="ventana">
+          <canvas data-sprite="asomarse" data-fijo="6" aria-hidden="true"></canvas>
+          <img src="/arte/misidpukllay-beta.webp" width="1280" height="800" loading="lazy" alt="Pantalla principal de MisiDpukllay: un estudio ilustrado con biblioteca y escritorio" />
+        </div>
+      </section>
+
+      <section class="cartel carrera">
+        <h2 class="grande">Top Car Racing</h2>
+        <div class="texto">
+          <p class="bajada">Carreras arcade en 3D para el navegador. La primera versión apunta a seis autos, dos circuitos y cinco rivales con pocas ganas de perder.</p>
+          <p class="bajada"><strong>En desarrollo.</strong> Todavía no se puede jugar. Mientras tanto, Misi calienta.</p>
+        </div>
+        <div class="pista"><canvas data-sprite="correr" data-fijo="2" role="img" aria-label="Misi corriendo por la pista"></canvas></div>
+      </section>
+
+      <section class="cartel lab" id="lab">
+        <div class="texto">
+          <h2 class="medio">En el Lab, Nalay lo ensaya primero</h2>
+          <p class="bajada">Suyu Misi Lab es donde viven los prototipos, las herramientas y los experimentos. Algunos se vuelven producto; otros se quedan como aprendizaje.</p>
+          <p class="bajada">Nalay viene de <i lang="qu">yanallay</i>, «ensayar» en quechua. Se le acabó la tinta y solo le alcanzó para la cola.</p>
+        </div>
+        <img class="nalay" src="/arte/nalay-plan.svg" width="471" height="533" loading="lazy" alt="Nalay, un gato blanco dibujado a plumón, sonríe con un plumón en la mano" />
+      </section>
+
+      <section class="cartel caras" id="gatos">
+        <h2 class="medio">Misi publica. Nalay ensaya. Los dos hacen caras.</h2>
+        <div class="cuerpo">
+          <div class="duo">
+            <figure><img data-gato="mascota" src={`/arte/caras/mascota-${inicial}.svg`} width="272" height="312" alt="Misi: tiene un plan" /><figcaption>Misi</figcaption></figure>
+            <figure><img data-gato="nalay" src={`/arte/caras/nalay-${inicial}.svg`} width="272" height="312" alt="Nalay: tiene un plan" /><figcaption>Nalay</figcaption></figure>
+          </div>
+          <div class="lista" role="group" aria-label="Elige una cara">
+            {caras.map(([id, nombre]) => <button type="button" data-cara={id} aria-pressed={id === inicial ? 'true' : 'false'}>{nombre}</button>)}
+          </div>
+        </div>
+      </section>
+
+      <section class="merch" aria-label="Merch">
+        <div class="piezas">
+          <img src="/arte/merch/01-polo-espalda-color.svg" width="900" height="900" loading="lazy" alt="Diseño de polo negro con Misi asomado en el destello" />
+          <img src="/arte/merch/05-gorra-bordada.svg" width="900" height="900" loading="lazy" alt="Diseño de gorra negra con la cara de Misi" />
+          <img src="/arte/merch/nalay-05-taza.svg" width="900" height="900" loading="lazy" alt="Diseño de taza con Nalay llorando y la frase «No guardé»" />
+        </div>
+        <p><strong>El merch está en diseño.</strong> Todavía no se vende; el gato insiste en probarlo antes.</p>
+      </section>
+
+      <section class="cartel estudio" id="estudio">
+        <img src="/arte/misi-asomado.svg" width="812" height="812" loading="lazy" alt="Misi asomado desde un destello amarillo y rojo" />
+        <div class="texto">
+          <h2 class="medio">Hecho en Lima, con un gato asomado</h2>
+          <p class="bajada"><i lang="qu">Misi</i> es gato en quechua. El destello es de donde se asoma, y así trabajamos: aparecer, probar y publicar.</p>
+          <p class="bajada">Mezclamos técnica limpia, oficio manual y gráfica popular peruana. Antes hicimos «1 Minuto para la Fiesta».</p>
+          <p class="bajada">Nos encuentras como <strong>@suyu_misi_lab</strong>.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie"><span>© {new Date().getFullYear()} Suyu Misi</span><span>Lima, Perú</span></footer>
+
+    <script>
+      import { animarSueltos } from '../scripts/sprites';
+      import { montarJuego } from '../scripts/juego';
+
+      animarSueltos();
+      montarJuego(document.querySelector<HTMLElement>('.escena')!);
+
+      const botones = document.querySelectorAll<HTMLButtonElement>('[data-cara]');
+      const gatos = document.querySelectorAll<HTMLImageElement>('[data-gato]');
+      for (const b of botones)
+        b.addEventListener('click', () => {
+          for (const o of botones) o.setAttribute('aria-pressed', String(o === b));
+          for (const g of gatos) {
+            g.src = `/arte/caras/${g.dataset.gato}-${b.dataset.cara}.svg`;
+            g.alt = `${g.dataset.gato === 'nalay' ? 'Nalay' : 'Misi'}: ${b.textContent!.toLowerCase()}`;
+          }
+        });
+    </script>
+  </body>
+</html>

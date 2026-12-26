@@ -64,7 +64,7 @@ Ejemplos:
 
 ## 7. Sistema visual [cerrado — resumen del repo]
 
-- **Dos niveles:** Core (blanco/negro sólido, sin sombras ni contornos; uso por defecto en juegos, tiendas, apps, web, documentación) y Expresiva (color plano chicha, sombra negra, ilustración, rodillo o tiza; tráilers, afiches, stickers, redes, merch). No mezclar niveles en un mismo lockup.
+- **Dos niveles:** Core (blanco/negro sólido, sin sombras ni contornos; uso por defecto en juegos, tiendas, apps, documentación) y Expresiva (color plano chicha, sombra negra, ilustración, rodillo o tiza; web del estudio, tráilers, afiches, stickers, redes, merch). No mezclar niveles en un mismo lockup.
 - **Isotipo:** destello de 16 puntas (8 largas, 8 cortas); Core con puntas suaves, Chicha con puntas afiladas y contorno negro. Cortes por tamaño: isotipo ≥48 px, compacto 32–47, gato 20–31, micro 16.
 - **Rótulo:** «Suyu» sobre «MISI» con dos estrellas de cinco puntas; es un dibujo, no una fuente, no se reescribe. Core en tinta plana; Chicha rojo con sombra negra y estrellas verdes.
 - **Lockups:** horizontal principal (web, cabeceras, Steam, itch.io), apilado (inicio de juego, vertical/cuadrado, empaques), isotipo solo (avatares, iconos, sellos), rótulo solo cuando el isotipo ya está en la pieza.
@@ -87,7 +87,8 @@ El manejo de merch vive en su propio documento: [`merch.md`](merch.md) (principi
 ## 9. Aplicaciones por canal [propuesta]
 
 - **Inicio de juego / splash:** lockup apilado Core; animación de 2 s pendiente [cerrado en el repo].
-- **Tiendas (Steam/itch.io) y web:** lockup horizontal Core; iconos de `marca/05-iconos`.
+- **Tiendas (Steam/itch.io):** lockup horizontal Core; iconos de `marca/05-iconos`.
+- **Web del estudio [cerrado, 2026-12-26]:** nivel Expresiva, lockup horizontal chicha y mascotas; iconos de `marca/05-iconos`. Reglas en [`DESIGN.md`](../DESIGN.md).
 - **Repos y documentación:** Lab horizontal; avatar Lab en perfiles dev. Nalay en devlogs y prototipos.
 - **Redes y stream:** avatar isotipo; Expresiva para anuncios y drops; Core para información.
 - **Merch y empaque:** sección 8; empaque con apilado.

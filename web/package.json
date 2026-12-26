@@ -1,0 +1,19 @@
+{
+  "name": "suyu-misi-web",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "artes": "node scripts/artes.mjs",
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/lexend": "^6.0.0",
+    "@fontsource/titan-one": "^6.0.0",
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6"
+  }
+}

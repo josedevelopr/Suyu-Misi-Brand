@@ -35,6 +35,7 @@ Tamaños mínimos, colores y reglas: [manual de identidad](docs/manual-de-identi
 marca/    archivos finales, listos para usar
 docs/     manual de identidad, mascotas y lámina general
 fuente/   geometría, artes originales y scripts que generan marca/
+web/      sitio del estudio (Astro); sus reglas están en DESIGN.md
 ```
 
 ## Regenerar

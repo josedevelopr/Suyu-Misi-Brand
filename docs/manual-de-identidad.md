@@ -16,7 +16,7 @@ Documentos hermanos: [definición de marca](definicion-de-marca.md) (quiénes so
 |---|---|---|
 | Registro | Blanco o negro sólido, sin sombras ni contornos | Color plano chicha, sombra negra sólida, ilustración, rodillo o tiza |
 | Carácter | Técnico, limpio y sobrio | Cercano, lúdico y vibrante |
-| Uso | Inicio de juego, tiendas, apps, web, documentación | Tráilers, afiches, stickers, redes, merch |
+| Uso | Inicio de juego, tiendas, apps, documentación | Web del estudio, tráilers, afiches, stickers, redes, merch |
 
 Core es la versión por defecto. No mezcles los dos niveles en un mismo lockup.
 
@@ -88,6 +88,8 @@ El verde neón no se reproduce en CMYK: pide una tinta directa fluorescente y el
 
 ## 7. Tipografía de apoyo (propuesta)
 **Lexend** para títulos y textos, **JetBrains Mono** para código e interfaz. Confirma sus licencias al descargarlas.
+
+En la web del estudio los títulos van en **Titan One** y los textos en Lexend; las dos tienen licencia SIL Open Font License 1.1. Reglas de la web: [`DESIGN.md`](../DESIGN.md).
 
 ## 8. Versión expresiva
 - **Chicha:** `*-chicha` en las carpetas 01, 02 y 03. Antes de un corte de vinilo, une las formas de la sombra.

@@ -1,0 +1,68 @@
+{
+ "respirar": {
+  "lado": 512,
+  "columnas": 6,
+  "cuadros": 12,
+  "fps": 8,
+  "bucle": true,
+  "pivote": {
+   "x": 0.5,
+   "y": 0.9712
+  }
+ },
+ "zarpazo": {
+  "lado": 512,
+  "columnas": 6,
+  "cuadros": 12,
+  "fps": 14,
+  "bucle": false,
+  "pivote": {
+   "x": 0.5,
+   "y": 0.9712
+  }
+ },
+ "asomarse": {
+  "lado": 384,
+  "columnas": 6,
+  "cuadros": 18,
+  "fps": 12,
+  "bucle": true,
+  "pivote": {
+   "x": 0.5,
+   "y": 0.8015
+  }
+ },
+ "correr": {
+  "lado": 320,
+  "columnas": 6,
+  "cuadros": 8,
+  "fps": 14,
+  "bucle": true,
+  "pivote": {
+   "x": 0.5,
+   "y": 0.9712
+  }
+ },
+ "saltar": {
+  "lado": 320,
+  "columnas": 6,
+  "cuadros": 14,
+  "fps": 14,
+  "bucle": false,
+  "pivote": {
+   "x": 0.5,
+   "y": 0.9712
+  }
+ },
+ "susto": {
+  "lado": 320,
+  "columnas": 6,
+  "cuadros": 14,
+  "fps": 14,
+  "bucle": false,
+  "pivote": {
+   "x": 0.5,
+   "y": 0.9712
+  }
+ }
+}
