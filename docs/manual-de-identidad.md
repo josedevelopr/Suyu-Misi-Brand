@@ -2,6 +2,8 @@
 
 ![Lámina de marca](presentacion.png)
 
+Documentos hermanos: [definición de marca](definicion-de-marca.md) (quiénes somos, actividad, tono) y [merch](merch.md) (líneas, cápsula héroe y lookbook). Este manual manda en el sistema visual.
+
 ## 1. Esencia
 
 **Suyu Misi** es un estudio independiente de videojuegos y aplicaciones con base en Lima, Perú. Su identidad combina la limpieza de un estudio indie moderno con el oficio manual y el carácter popular de la gráfica chicha peruana.
