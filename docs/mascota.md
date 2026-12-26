@@ -1,12 +1,14 @@
-# Suyu Misi: mascota v2
+# Suyu Misi: mascotas Misi y Nalay
 
 ![Rasgos de Misi](mascota.png)
 
-Versiones aprobadas el 2026-12-26: Misi y Misi Boceto.
+Aprobadas el 2026-12-26. Para dibujarlas, animarlas o generar contenido nuevo: [hoja de personaje](personaje.md).
+
+## Misi
 
 **Misi** («gato» en quechua) es el gato que se asoma en el isotipo, ahora con cuerpo. No reemplaza al isotipo: lo acompaña en el nivel Expresiva y en el merch.
 
-## Personalidad
+### Personalidad
 
 | | |
 |---|---|
@@ -16,7 +18,7 @@ Versiones aprobadas el 2026-12-26: Misi y Misi Boceto.
 | Humor | Seco. Habla poco y mira mucho. |
 | Debilidad | Las estrellas verdes, el café ajeno y «un nivel más». |
 
-## Rasgos que no cambian
+### Rasgos que no cambian
 
 1. **Cabeza en M:** la silueta del isotipo con mandíbula. No se deforma ni gira; de perfil se ven las dos orejas.
 2. **Ojos con horizonte:** base recta. Solo la rompen el susto y el KO.
@@ -26,7 +28,21 @@ Versiones aprobadas el 2026-12-26: Misi y Misi Boceto.
 
 El cuerpo es negro entero (tinta `#121317`): sin hocico, panza ni patas blancas, y sin rosa en las orejas.
 
-## Versiones
+## Nalay
+
+![Misi y Nalay](nalay.png)
+
+**Nalay**, o **Nala** en corto, es el segundo gato de la marca. Su nombre viene de *yanallay*, «ensayar» o «probar» en quechua. Se dibuja a plumón: se le acabó la tinta y solo le alcanzó para la cola.
+
+- **Comparte con Misi:** cabeza en M, oreja mordida, collar con estrella y la cola que habla.
+- **Lo suyo:** línea a mano, relleno blanco, orejas en punta, ojos de punto con base recta y bigotes que cruzan el borde.
+- **Dónde va (propuesta):** Misi firma lo publicado (Suyu Misi). Nalay acompaña lo que está en prueba (Suyu Misi Lab): prototipos, devlogs, stream y merch dev.
+- **Una tinta:** en prenda clara va la línea negra; en prenda negra, la línea blanca sin relleno, y se ve como un gato negro.
+- **Línea fina:** para bordado o tamaños chicos, usa solo la cara y prueba una muestra antes de producir.
+
+## Versiones de archivo
+
+Valen para las dos mascotas.
 
 | Archivo | Uso |
 |---|---|
@@ -47,18 +63,6 @@ El cuerpo es negro entero (tinta `#121317`): sin hocico, panza ni patas blancas,
 - `marca/07-mascota/caras`: 13 caras en 4 versiones.
 - `marca/07-mascota/giros` y `colas`: giro del personaje y signos.
 - `marca/07-mascota/png`: PNG con fondo transparente.
-- `fuente/mascota`: código que genera los SVG. Desde esa carpeta: `python3 exportar.py ../../marca/07-mascota` y `python3 linea.py ../../marca/07-mascota/boceto`.
-
-## Variante: Misi Boceto
-
-![Misi y Misi Boceto](mascota-boceto.png)
-
-El mismo Misi dibujado a plumón. Se le acabó la tinta y solo le alcanzó para la cola.
-
-- **Se queda:** cabeza en M, oreja mordida, collar con estrella y la cola que habla.
-- **Cambia:** línea a mano, relleno blanco, ojos de punto con base recta y bigotes que cruzan el borde.
-- **Dónde va (propuesta):** Misi firma lo publicado (Suyu Misi); Boceto acompaña lo que está en prueba (Suyu Misi Lab): prototipos, devlogs, stream y merch dev. No van juntos en una misma pieza, salvo para compararlos.
-- **Una tinta:** en prenda clara va la línea negra; en prenda negra, la línea blanca sin relleno, y vuelve a ser un gato negro.
-- **Línea fina:** para bordado o tamaños chicos, usar solo la cara y probar una muestra antes de producir.
-
-Archivos en `marca/07-mascota/boceto`: 9 poses y 14 caras en 4 versiones, con PNG transparentes. Código: `fuente/mascota/linea.py`.
+- `marca/07-mascota/nalay`: 9 poses y 14 caras de Nalay en 4 versiones, con sus PNG.
+- `marca/07-mascota/personaje`: poses T, emociones, piezas y sprites de los dos.
+- `fuente/mascota`: código que genera los SVG. Desde esa carpeta: `python3 exportar.py ../../marca/07-mascota` y `python3 linea.py ../../marca/07-mascota/nalay`.

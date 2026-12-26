@@ -1,0 +1,618 @@
+{
+ "mascota/respirar": {
+  "image": "mascota/suyu-misi-mascota-respirar-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 2,
+  "frames": 12,
+  "fps": 8,
+  "loop": true,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Reposo"
+   },
+   {
+    "frame": 3,
+    "name": "Infla"
+   },
+   {
+    "frame": 6,
+    "name": "Lleno"
+   },
+   {
+    "frame": 8,
+    "name": "Parpadeo"
+   },
+   {
+    "frame": 10,
+    "name": "Suelta"
+   }
+  ]
+ },
+ "mascota/caminar": {
+  "image": "mascota/suyu-misi-mascota-caminar-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 2,
+  "frames": 8,
+  "fps": 12,
+  "loop": true,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Contacto"
+   },
+   {
+    "frame": 1,
+    "name": "Baja"
+   },
+   {
+    "frame": 2,
+    "name": "Paso"
+   },
+   {
+    "frame": 3,
+    "name": "Sube"
+   },
+   {
+    "frame": 4,
+    "name": "Contacto"
+   },
+   {
+    "frame": 5,
+    "name": "Baja"
+   },
+   {
+    "frame": 6,
+    "name": "Paso"
+   },
+   {
+    "frame": 7,
+    "name": "Sube"
+   }
+  ]
+ },
+ "mascota/correr": {
+  "image": "mascota/suyu-misi-mascota-correr-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 2,
+  "frames": 8,
+  "fps": 14,
+  "loop": true,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Contacto"
+   },
+   {
+    "frame": 1,
+    "name": "Empuje"
+   },
+   {
+    "frame": 2,
+    "name": "Impulso"
+   },
+   {
+    "frame": 3,
+    "name": "Vuelo"
+   },
+   {
+    "frame": 4,
+    "name": "Contacto"
+   },
+   {
+    "frame": 5,
+    "name": "Empuje"
+   },
+   {
+    "frame": 6,
+    "name": "Impulso"
+   },
+   {
+    "frame": 7,
+    "name": "Vuelo"
+   }
+  ]
+ },
+ "mascota/saltar": {
+  "image": "mascota/suyu-misi-mascota-saltar-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 3,
+  "frames": 14,
+  "fps": 14,
+  "loop": false,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Reposo"
+   },
+   {
+    "frame": 2,
+    "name": "Anticipa"
+   },
+   {
+    "frame": 4,
+    "name": "Despega"
+   },
+   {
+    "frame": 5,
+    "name": "Sube"
+   },
+   {
+    "frame": 7,
+    "name": "Cima"
+   },
+   {
+    "frame": 9,
+    "name": "Cae"
+   },
+   {
+    "frame": 10,
+    "name": "Aplasta"
+   },
+   {
+    "frame": 13,
+    "name": "Reposo"
+   }
+  ]
+ },
+ "mascota/zarpazo": {
+  "image": "mascota/suyu-misi-mascota-zarpazo-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 2,
+  "frames": 12,
+  "fps": 14,
+  "loop": false,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Guardia"
+   },
+   {
+    "frame": 2,
+    "name": "Anticipa"
+   },
+   {
+    "frame": 4,
+    "name": "Garras"
+   },
+   {
+    "frame": 5,
+    "name": "Golpe"
+   },
+   {
+    "frame": 6,
+    "name": "Arrastre"
+   },
+   {
+    "frame": 8,
+    "name": "Recupera"
+   }
+  ]
+ },
+ "mascota/susto": {
+  "image": "mascota/suyu-misi-mascota-susto-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 3,
+  "frames": 14,
+  "fps": 14,
+  "loop": false,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Reposo"
+   },
+   {
+    "frame": 2,
+    "name": "Encoge"
+   },
+   {
+    "frame": 4,
+    "name": "Salta"
+   },
+   {
+    "frame": 6,
+    "name": "Cuelga"
+   },
+   {
+    "frame": 8,
+    "name": "Cae"
+   },
+   {
+    "frame": 10,
+    "name": "Aplasta"
+   },
+   {
+    "frame": 13,
+    "name": "Lunes"
+   }
+  ]
+ },
+ "mascota/asomarse": {
+  "image": "mascota/suyu-misi-mascota-asomarse-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 3,
+  "frames": 18,
+  "fps": 12,
+  "loop": true,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.8015
+  },
+  "keys": [
+   {
+    "frame": 2,
+    "name": "Orejas"
+   },
+   {
+    "frame": 3,
+    "name": "Ojos"
+   },
+   {
+    "frame": 6,
+    "name": "Llega"
+   },
+   {
+    "frame": 9,
+    "name": "Mira a un lado"
+   },
+   {
+    "frame": 12,
+    "name": "Mira al otro"
+   },
+   {
+    "frame": 14,
+    "name": "Parpadea"
+   },
+   {
+    "frame": 17,
+    "name": "Se esconde"
+   }
+  ]
+ },
+ "nalay/respirar": {
+  "image": "nalay/suyu-misi-nalay-respirar-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 2,
+  "frames": 12,
+  "fps": 8,
+  "loop": true,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Reposo"
+   },
+   {
+    "frame": 3,
+    "name": "Infla"
+   },
+   {
+    "frame": 6,
+    "name": "Lleno"
+   },
+   {
+    "frame": 8,
+    "name": "Parpadeo"
+   },
+   {
+    "frame": 10,
+    "name": "Suelta"
+   }
+  ]
+ },
+ "nalay/caminar": {
+  "image": "nalay/suyu-misi-nalay-caminar-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 2,
+  "frames": 8,
+  "fps": 12,
+  "loop": true,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Contacto"
+   },
+   {
+    "frame": 1,
+    "name": "Baja"
+   },
+   {
+    "frame": 2,
+    "name": "Paso"
+   },
+   {
+    "frame": 3,
+    "name": "Sube"
+   },
+   {
+    "frame": 4,
+    "name": "Contacto"
+   },
+   {
+    "frame": 5,
+    "name": "Baja"
+   },
+   {
+    "frame": 6,
+    "name": "Paso"
+   },
+   {
+    "frame": 7,
+    "name": "Sube"
+   }
+  ]
+ },
+ "nalay/correr": {
+  "image": "nalay/suyu-misi-nalay-correr-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 2,
+  "frames": 8,
+  "fps": 14,
+  "loop": true,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Contacto"
+   },
+   {
+    "frame": 1,
+    "name": "Empuje"
+   },
+   {
+    "frame": 2,
+    "name": "Impulso"
+   },
+   {
+    "frame": 3,
+    "name": "Vuelo"
+   },
+   {
+    "frame": 4,
+    "name": "Contacto"
+   },
+   {
+    "frame": 5,
+    "name": "Empuje"
+   },
+   {
+    "frame": 6,
+    "name": "Impulso"
+   },
+   {
+    "frame": 7,
+    "name": "Vuelo"
+   }
+  ]
+ },
+ "nalay/saltar": {
+  "image": "nalay/suyu-misi-nalay-saltar-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 3,
+  "frames": 14,
+  "fps": 14,
+  "loop": false,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Reposo"
+   },
+   {
+    "frame": 2,
+    "name": "Anticipa"
+   },
+   {
+    "frame": 4,
+    "name": "Despega"
+   },
+   {
+    "frame": 5,
+    "name": "Sube"
+   },
+   {
+    "frame": 7,
+    "name": "Cima"
+   },
+   {
+    "frame": 9,
+    "name": "Cae"
+   },
+   {
+    "frame": 10,
+    "name": "Aplasta"
+   },
+   {
+    "frame": 13,
+    "name": "Reposo"
+   }
+  ]
+ },
+ "nalay/zarpazo": {
+  "image": "nalay/suyu-misi-nalay-zarpazo-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 2,
+  "frames": 12,
+  "fps": 14,
+  "loop": false,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Guardia"
+   },
+   {
+    "frame": 2,
+    "name": "Anticipa"
+   },
+   {
+    "frame": 4,
+    "name": "Garras"
+   },
+   {
+    "frame": 5,
+    "name": "Golpe"
+   },
+   {
+    "frame": 6,
+    "name": "Arrastre"
+   },
+   {
+    "frame": 8,
+    "name": "Recupera"
+   }
+  ]
+ },
+ "nalay/susto": {
+  "image": "nalay/suyu-misi-nalay-susto-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 3,
+  "frames": 14,
+  "fps": 14,
+  "loop": false,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.9712
+  },
+  "keys": [
+   {
+    "frame": 0,
+    "name": "Reposo"
+   },
+   {
+    "frame": 2,
+    "name": "Encoge"
+   },
+   {
+    "frame": 4,
+    "name": "Salta"
+   },
+   {
+    "frame": 6,
+    "name": "Cuelga"
+   },
+   {
+    "frame": 8,
+    "name": "Cae"
+   },
+   {
+    "frame": 10,
+    "name": "Aplasta"
+   },
+   {
+    "frame": 13,
+    "name": "Lunes"
+   }
+  ]
+ },
+ "nalay/asomarse": {
+  "image": "nalay/suyu-misi-nalay-asomarse-512.png",
+  "frameWidth": 512,
+  "frameHeight": 512,
+  "columns": 6,
+  "rows": 3,
+  "frames": 18,
+  "fps": 12,
+  "loop": true,
+  "pivot": {
+   "x": 0.5,
+   "y": 0.8015
+  },
+  "keys": [
+   {
+    "frame": 2,
+    "name": "Orejas"
+   },
+   {
+    "frame": 3,
+    "name": "Ojos"
+   },
+   {
+    "frame": 6,
+    "name": "Llega"
+   },
+   {
+    "frame": 9,
+    "name": "Mira a un lado"
+   },
+   {
+    "frame": 12,
+    "name": "Mira al otro"
+   },
+   {
+    "frame": 14,
+    "name": "Parpadea"
+   },
+   {
+    "frame": 17,
+    "name": "Se esconde"
+   }
+  ]
+ }
+}

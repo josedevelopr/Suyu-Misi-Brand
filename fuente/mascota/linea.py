@@ -1,4 +1,4 @@
-"""Misi Boceto: el mismo Misi dibujado a plumon. Linea a mano, ojos de punto, cola a tinta."""
+"""Nalay (Nala), el segundo gato: dibujado a plumon. Linea a mano, ojos de punto, cola a tinta."""
 from misi import *
 import random
 class Fig(Fig): trap=.7
@@ -224,12 +224,12 @@ def tinta_b(F):
     return unary_union([q for q in (g.geoms if hasattr(g,'geoms') else [g]) if q.area>22])
 def tinta_b_svg(F,c="#000000",pad=14):
     g=tinta_b(F); x0,y0,x1,y1=g.bounds; w,h=x1-x0+2*pad,y1-y0+2*pad
-    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{f(x0-pad)} {f(y0-pad)} {f(w)} {f(h)}" width="{f(w)}" height="{f(h)}" role="img"><title>Misi Boceto</title><path fill="{c}" fill-rule="evenodd" d="{path(g)}"/></svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{f(x0-pad)} {f(y0-pad)} {f(w)} {f(h)}" width="{f(w)}" height="{f(h)}" role="img"><title>Nalay</title><path fill="{c}" fill-rule="evenodd" d="{path(g)}"/></svg>'
 def exportar_b(out):
     import os
-    P="suyu-misi-boceto-"
+    P="suyu-misi-nalay-"
     def w(d,n,s): os.makedirs(f"{out}/{d}",exist_ok=True); open(f"{out}/{d}/{P}{n}.svg","w").write(s)
     for d,it in (("poses",[(k,v()) for k,v in POSES_B.items()]),("caras",[("cara-"+k,cabeza_b(k)) for k,_ in CARAS_B])):
-        for k,F in it: w(d,k+"-color",F.svg(title="Misi Boceto")); w(d,k+"-contorno",F.svg(key=11,title="Misi Boceto")); w(d,k+"-1tinta-positivo",tinta_b_svg(F)); w(d,k+"-1tinta-negativo",tinta_b_svg(F,"#FFFFFF"))
+        for k,F in it: w(d,k+"-color",F.svg(title="Nalay")); w(d,k+"-contorno",F.svg(key=11,title="Nalay")); w(d,k+"-1tinta-positivo",tinta_b_svg(F)); w(d,k+"-1tinta-negativo",tinta_b_svg(F,"#FFFFFF"))
 if __name__=="__main__":
     import sys; exportar_b(sys.argv[1])

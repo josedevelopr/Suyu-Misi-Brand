@@ -1,0 +1,842 @@
+{
+ "unidad": "px del dibujo; piso en y=491, eje en x=128",
+ "huesos": {
+  "brazo": [
+   46,
+   44
+  ],
+  "pierna": [
+   23,
+   21.5
+  ]
+ },
+ "vistas": {
+  "mascota-frente": {
+   "cabeza": {
+    "archivo": "piezas/mascota-frente/cabeza.svg",
+    "posicion": [
+     4.0,
+     34.1
+    ],
+    "tamano": [
+     248.0,
+     288.0
+    ],
+    "pivote": [
+     124.0,
+     265.9
+    ],
+    "articulacion": [
+     128,
+     300
+    ],
+    "z": 60,
+    "padre": "torso"
+   },
+   "collar": {
+    "archivo": "piezas/mascota-frente/collar.svg",
+    "posicion": [
+     70.0,
+     303.0
+    ],
+    "tamano": [
+     116.0,
+     70.4
+    ],
+    "pivote": [
+     58.0,
+     15.0
+    ],
+    "articulacion": [
+     128,
+     318
+    ],
+    "z": 50,
+    "padre": "torso"
+   },
+   "torso": {
+    "archivo": "piezas/mascota-frente/torso.svg",
+    "posicion": [
+     70.6,
+     290.6
+    ],
+    "tamano": [
+     114.8,
+     167.4
+    ],
+    "pivote": [
+     57.4,
+     143.4
+    ],
+    "articulacion": [
+     128,
+     434
+    ],
+    "z": 20,
+    "padre": "raiz"
+   },
+   "brazo-izq-dibujo": {
+    "archivo": "piezas/mascota-frente/brazo-izq-dibujo.svg",
+    "posicion": [
+     76.0,
+     327.5
+    ],
+    "tamano": [
+     38.0,
+     121.5
+    ],
+    "pivote": [
+     19.0,
+     12.5
+    ],
+    "articulacion": [
+     95,
+     340
+    ],
+    "z": 40,
+    "padre": "torso"
+   },
+   "pierna-izq-dibujo": {
+    "archivo": "piezas/mascota-frente/pierna-izq-dibujo.svg",
+    "posicion": [
+     58.8,
+     400.0
+    ],
+    "tamano": [
+     69.2,
+     100.0
+    ],
+    "pivote": [
+     43.2,
+     26.0
+    ],
+    "articulacion": [
+     102,
+     426
+    ],
+    "z": 10,
+    "padre": "torso"
+   },
+   "brazo-der-dibujo": {
+    "archivo": "piezas/mascota-frente/brazo-der-dibujo.svg",
+    "posicion": [
+     142.0,
+     327.5
+    ],
+    "tamano": [
+     38.0,
+     121.5
+    ],
+    "pivote": [
+     19.0,
+     12.5
+    ],
+    "articulacion": [
+     161,
+     340
+    ],
+    "z": 40,
+    "padre": "torso"
+   },
+   "pierna-der-dibujo": {
+    "archivo": "piezas/mascota-frente/pierna-der-dibujo.svg",
+    "posicion": [
+     128.0,
+     400.0
+    ],
+    "tamano": [
+     69.2,
+     100.0
+    ],
+    "pivote": [
+     26.0,
+     26.0
+    ],
+    "articulacion": [
+     154,
+     426
+    ],
+    "z": 10,
+    "padre": "torso"
+   },
+   "cola": {
+    "archivo": "piezas/mascota-frente/cola.svg",
+    "posicion": [
+     164.0,
+     317.2
+    ],
+    "tamano": [
+     112.3,
+     134.8
+    ],
+    "pivote": [
+     16.0,
+     118.8
+    ],
+    "articulacion": [
+     180,
+     436
+    ],
+    "z": 5,
+    "padre": "torso"
+   },
+   "cabeza-separacion": {
+    "archivo": "piezas/mascota-frente/cabeza-separacion.svg",
+    "posicion": [
+     -1.0,
+     29.1
+    ],
+    "tamano": [
+     258.0,
+     298.0
+    ],
+    "pivote": [
+     129.0,
+     270.9
+    ],
+    "articulacion": [
+     128,
+     300
+    ],
+    "z": 59,
+    "padre": "torso"
+   },
+   "collar-separacion": {
+    "archivo": "piezas/mascota-frente/collar-separacion.svg",
+    "posicion": [
+     65.0,
+     298.0
+    ],
+    "tamano": [
+     126.0,
+     80.4
+    ],
+    "pivote": [
+     63.0,
+     20.0
+    ],
+    "articulacion": [
+     128,
+     318
+    ],
+    "z": 49,
+    "padre": "torso"
+   },
+   "brazo-izq-dibujo-separacion": {
+    "archivo": "piezas/mascota-frente/brazo-izq-dibujo-separacion.svg",
+    "posicion": [
+     71.0,
+     322.5
+    ],
+    "tamano": [
+     48.0,
+     131.5
+    ],
+    "pivote": [
+     24.0,
+     17.5
+    ],
+    "articulacion": [
+     95,
+     340
+    ],
+    "z": 39,
+    "padre": "torso"
+   },
+   "brazo-der-dibujo-separacion": {
+    "archivo": "piezas/mascota-frente/brazo-der-dibujo-separacion.svg",
+    "posicion": [
+     137.0,
+     322.5
+    ],
+    "tamano": [
+     48.0,
+     131.5
+    ],
+    "pivote": [
+     24.0,
+     17.5
+    ],
+    "articulacion": [
+     161,
+     340
+    ],
+    "z": 39,
+    "padre": "torso"
+   }
+  },
+  "mascota-perfil": {
+   "cabeza": {
+    "archivo": "piezas/mascota-perfil/cabeza.svg",
+    "posicion": [
+     16.0,
+     34.1
+    ],
+    "tamano": [
+     234.0,
+     288.0
+    ],
+    "pivote": [
+     112.0,
+     265.9
+    ],
+    "articulacion": [
+     128,
+     300
+    ],
+    "z": 60,
+    "padre": "torso"
+   },
+   "collar": {
+    "archivo": "piezas/mascota-perfil/collar.svg",
+    "posicion": [
+     76.0,
+     304.0
+    ],
+    "tamano": [
+     110.0,
+     65.4
+    ],
+    "pivote": [
+     52.0,
+     14.0
+    ],
+    "articulacion": [
+     128,
+     318
+    ],
+    "z": 50,
+    "padre": "torso"
+   },
+   "torso": {
+    "archivo": "piezas/mascota-perfil/torso.svg",
+    "posicion": [
+     79.0,
+     288.6
+    ],
+    "tamano": [
+     99.1,
+     169.2
+    ],
+    "pivote": [
+     47.0,
+     145.4
+    ],
+    "articulacion": [
+     126,
+     434
+    ],
+    "z": 20,
+    "padre": "raiz"
+   },
+   "brazo-cerca": {
+    "archivo": "piezas/mascota-perfil/brazo-cerca.svg",
+    "posicion": [
+     104.5,
+     326.5
+    ],
+    "tamano": [
+     39.0,
+     123.0
+    ],
+    "pivote": [
+     19.5,
+     13.5
+    ],
+    "articulacion": [
+     124,
+     340
+    ],
+    "z": 70,
+    "padre": "torso"
+   },
+   "brazo-lejos": {
+    "archivo": "piezas/mascota-perfil/brazo-lejos.svg",
+    "posicion": [
+     114.5,
+     326.5
+    ],
+    "tamano": [
+     39.0,
+     123.0
+    ],
+    "pivote": [
+     19.5,
+     13.5
+    ],
+    "articulacion": [
+     134,
+     340
+    ],
+    "z": 2,
+    "padre": "torso"
+   },
+   "pierna-cerca": {
+    "archivo": "piezas/mascota-perfil/pierna-cerca.svg",
+    "posicion": [
+     98.0,
+     411.0
+    ],
+    "tamano": [
+     64.2,
+     87.0
+    ],
+    "pivote": [
+     23.0,
+     23.0
+    ],
+    "articulacion": [
+     121,
+     434
+    ],
+    "z": 25,
+    "padre": "torso"
+   },
+   "pierna-lejos": {
+    "archivo": "piezas/mascota-perfil/pierna-lejos.svg",
+    "posicion": [
+     112.0,
+     411.0
+    ],
+    "tamano": [
+     64.2,
+     87.0
+    ],
+    "pivote": [
+     23.0,
+     23.0
+    ],
+    "articulacion": [
+     135,
+     434
+    ],
+    "z": 8,
+    "padre": "torso"
+   },
+   "cola": {
+    "archivo": "piezas/mascota-perfil/cola.svg",
+    "posicion": [
+     -35.4,
+     358.9
+    ],
+    "tamano": [
+     143.4,
+     105.0
+    ],
+    "pivote": [
+     127.4,
+     77.1
+    ],
+    "articulacion": [
+     92,
+     436
+    ],
+    "z": 5,
+    "padre": "torso"
+   },
+   "cabeza-separacion": {
+    "archivo": "piezas/mascota-perfil/cabeza-separacion.svg",
+    "posicion": [
+     11.0,
+     29.1
+    ],
+    "tamano": [
+     244.0,
+     298.0
+    ],
+    "pivote": [
+     117.0,
+     270.9
+    ],
+    "articulacion": [
+     128,
+     300
+    ],
+    "z": 59,
+    "padre": "torso"
+   },
+   "collar-separacion": {
+    "archivo": "piezas/mascota-perfil/collar-separacion.svg",
+    "posicion": [
+     71.0,
+     299.0
+    ],
+    "tamano": [
+     120.0,
+     75.4
+    ],
+    "pivote": [
+     57.0,
+     19.0
+    ],
+    "articulacion": [
+     128,
+     318
+    ],
+    "z": 49,
+    "padre": "torso"
+   },
+   "brazo-cerca-separacion": {
+    "archivo": "piezas/mascota-perfil/brazo-cerca-separacion.svg",
+    "posicion": [
+     99.5,
+     321.5
+    ],
+    "tamano": [
+     49.0,
+     133.0
+    ],
+    "pivote": [
+     24.5,
+     18.5
+    ],
+    "articulacion": [
+     124,
+     340
+    ],
+    "z": 69,
+    "padre": "torso"
+   }
+  },
+  "nalay-frente": {
+   "cabeza": {
+    "archivo": "piezas/nalay-frente/cabeza.svg",
+    "posicion": [
+     -13.5,
+     -5.6
+    ],
+    "tamano": [
+     283.0,
+     332.3
+    ],
+    "pivote": [
+     141.5,
+     305.6
+    ],
+    "articulacion": [
+     128,
+     300
+    ],
+    "z": 60,
+    "padre": "torso"
+   },
+   "collar": {
+    "archivo": "piezas/nalay-frente/collar.svg",
+    "posicion": [
+     69.0,
+     302.0
+    ],
+    "tamano": [
+     118.0,
+     68.7
+    ],
+    "pivote": [
+     59.0,
+     16.0
+    ],
+    "articulacion": [
+     128,
+     318
+    ],
+    "z": 50,
+    "padre": "torso"
+   },
+   "torso": {
+    "archivo": "piezas/nalay-frente/torso.svg",
+    "posicion": [
+     69.1,
+     289.1
+    ],
+    "tamano": [
+     117.8,
+     170.4
+    ],
+    "pivote": [
+     58.9,
+     144.9
+    ],
+    "articulacion": [
+     128,
+     434
+    ],
+    "z": 20,
+    "padre": "raiz"
+   },
+   "brazo-izq-dibujo": {
+    "archivo": "piezas/nalay-frente/brazo-izq-dibujo.svg",
+    "posicion": [
+     76.0,
+     325.0
+    ],
+    "tamano": [
+     38.0,
+     124.0
+    ],
+    "pivote": [
+     19.0,
+     15.0
+    ],
+    "articulacion": [
+     95,
+     340
+    ],
+    "z": 40,
+    "padre": "torso"
+   },
+   "pierna-izq-dibujo": {
+    "archivo": "piezas/nalay-frente/pierna-izq-dibujo.svg",
+    "posicion": [
+     57.3,
+     398.5
+    ],
+    "tamano": [
+     72.2,
+     103.0
+    ],
+    "pivote": [
+     44.7,
+     27.5
+    ],
+    "articulacion": [
+     102,
+     426
+    ],
+    "z": 10,
+    "padre": "torso"
+   },
+   "brazo-der-dibujo": {
+    "archivo": "piezas/nalay-frente/brazo-der-dibujo.svg",
+    "posicion": [
+     142.0,
+     325.0
+    ],
+    "tamano": [
+     38.0,
+     124.0
+    ],
+    "pivote": [
+     19.0,
+     15.0
+    ],
+    "articulacion": [
+     161,
+     340
+    ],
+    "z": 40,
+    "padre": "torso"
+   },
+   "pierna-der-dibujo": {
+    "archivo": "piezas/nalay-frente/pierna-der-dibujo.svg",
+    "posicion": [
+     126.5,
+     398.5
+    ],
+    "tamano": [
+     72.2,
+     103.0
+    ],
+    "pivote": [
+     27.5,
+     27.5
+    ],
+    "articulacion": [
+     154,
+     426
+    ],
+    "z": 10,
+    "padre": "torso"
+   },
+   "cola": {
+    "archivo": "piezas/nalay-frente/cola.svg",
+    "posicion": [
+     164.0,
+     317.2
+    ],
+    "tamano": [
+     112.3,
+     134.8
+    ],
+    "pivote": [
+     16.0,
+     118.8
+    ],
+    "articulacion": [
+     180,
+     436
+    ],
+    "z": 5,
+    "padre": "torso"
+   }
+  },
+  "nalay-perfil": {
+   "cabeza": {
+    "archivo": "piezas/nalay-perfil/cabeza.svg",
+    "posicion": [
+     13.4,
+     -5.6
+    ],
+    "tamano": [
+     236.6,
+     332.3
+    ],
+    "pivote": [
+     114.6,
+     305.6
+    ],
+    "articulacion": [
+     128,
+     300
+    ],
+    "z": 60,
+    "padre": "torso"
+   },
+   "collar": {
+    "archivo": "piezas/nalay-perfil/collar.svg",
+    "posicion": [
+     75.0,
+     303.0
+    ],
+    "tamano": [
+     112.0,
+     63.7
+    ],
+    "pivote": [
+     53.0,
+     15.0
+    ],
+    "articulacion": [
+     128,
+     318
+    ],
+    "z": 50,
+    "padre": "torso"
+   },
+   "torso": {
+    "archivo": "piezas/nalay-perfil/torso.svg",
+    "posicion": [
+     77.5,
+     287.1
+    ],
+    "tamano": [
+     102.1,
+     172.2
+    ],
+    "pivote": [
+     48.5,
+     146.9
+    ],
+    "articulacion": [
+     126,
+     434
+    ],
+    "z": 20,
+    "padre": "raiz"
+   },
+   "brazo-cerca": {
+    "archivo": "piezas/nalay-perfil/brazo-cerca.svg",
+    "posicion": [
+     105.0,
+     324.5
+    ],
+    "tamano": [
+     38.0,
+     124.5
+    ],
+    "pivote": [
+     19.0,
+     15.5
+    ],
+    "articulacion": [
+     124,
+     340
+    ],
+    "z": 70,
+    "padre": "torso"
+   },
+   "brazo-lejos": {
+    "archivo": "piezas/nalay-perfil/brazo-lejos.svg",
+    "posicion": [
+     115.0,
+     324.5
+    ],
+    "tamano": [
+     38.0,
+     124.5
+    ],
+    "pivote": [
+     19.0,
+     15.5
+    ],
+    "articulacion": [
+     134,
+     340
+    ],
+    "z": 2,
+    "padre": "torso"
+   },
+   "pierna-cerca": {
+    "archivo": "piezas/nalay-perfil/pierna-cerca.svg",
+    "posicion": [
+     96.5,
+     409.5
+    ],
+    "tamano": [
+     67.2,
+     90.0
+    ],
+    "pivote": [
+     24.5,
+     24.5
+    ],
+    "articulacion": [
+     121,
+     434
+    ],
+    "z": 25,
+    "padre": "torso"
+   },
+   "pierna-lejos": {
+    "archivo": "piezas/nalay-perfil/pierna-lejos.svg",
+    "posicion": [
+     110.5,
+     409.5
+    ],
+    "tamano": [
+     67.2,
+     90.0
+    ],
+    "pivote": [
+     24.5,
+     24.5
+    ],
+    "articulacion": [
+     135,
+     434
+    ],
+    "z": 8,
+    "padre": "torso"
+   },
+   "cola": {
+    "archivo": "piezas/nalay-perfil/cola.svg",
+    "posicion": [
+     -35.4,
+     358.9
+    ],
+    "tamano": [
+     143.4,
+     105.0
+    ],
+    "pivote": [
+     127.4,
+     77.1
+    ],
+    "articulacion": [
+     92,
+     436
+    ],
+    "z": 5,
+    "padre": "torso"
+   }
+  }
+ }
+}

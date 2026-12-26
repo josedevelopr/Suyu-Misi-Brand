@@ -37,6 +37,8 @@ Cápsula de lanzamiento (6 piezas, en este orden de prioridad):
 Regla de surtido: 70 % cápsula héroe permanente, 30 % drops limitados (Expresiva, casacas, lavados). Cada drop se anuncia como cartel chicha; la cápsula se vende en Core sobrio.
 
 ## Ejemplos
+**Mascotas:** aplicaciones de Misi y de Nalay (Nala) en [`merch/mascota/`](merch/mascota/): polos, gorra, pin, tote, tazas, libreta, stickers y la tira «No tocar». Reglas de uso en [`mascota.md`](mascota.md).
+
 Ejemplos de uso en estilo realista generados con Gemini a pedido de Jose (2026-12-25): primera ronda de polo regular en ronda vigente boxy/sutil/casacas en [`merch/boxy/`](merch/boxy/) (12 piezas) y lookbook editorial con modelos estilizados en [`merch/lookbook/`](merch/lookbook/) (6 fotos, cápsula héroe, calles de Lima con afiches chicha), cada carpeta con su hoja de contacto `00-hoja-contacto.jpg` (versiones web; originales en alta con Jose/Mell), usando las piezas de referencia; el contorno de puntas sale levemente redibujado por la generación, no es el vector exacto. Son referencia de composición y estilo, no arte final de imprenta; el arte final sale del kit del repo (`marca/`) en SVG/PDF.
 
 

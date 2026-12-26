@@ -2,6 +2,8 @@
 
 Definición completa de la marca, cerrada el 2026-12-25 a pedido de Jose. Fuente visual cerrada: repo `josedevelopr/Suyu-Misi-Lab-Brand` (manual de identidad y kit `marca/`). Lo marcado **[cerrado]** ya está en ese repo o lo dijo Jose; lo marcado **[propuesta]** es redacción de Mell para que Jose apruebe, ajuste o descarte. Nada de esto redibuja el logo.
 
+Ampliada el 2026-12-26 con las mascotas Misi y Nalay (al final de la sección 7).
+
 ## 1. Arquitectura de marca [cerrado + propuesta]
 
 - **Suyu Misi** — marca principal y sello paraguas. Firma los juegos y apps publicados, la web, las tiendas y el merch de venta.
@@ -66,10 +68,17 @@ Ejemplos:
 - **Isotipo:** destello de 16 puntas (8 largas, 8 cortas); Core con puntas suaves, Chicha con puntas afiladas y contorno negro. Cortes por tamaño: isotipo ≥48 px, compacto 32–47, gato 20–31, micro 16.
 - **Rótulo:** «Suyu» sobre «MISI» con dos estrellas de cinco puntas; es un dibujo, no una fuente, no se reescribe. Core en tinta plana; Chicha rojo con sombra negra y estrellas verdes.
 - **Lockups:** horizontal principal (web, cabeceras, Steam, itch.io), apilado (inicio de juego, vertical/cuadrado, empaques), isotipo solo (avatares, iconos, sellos), rótulo solo cuando el isotipo ya está en la pieza.
-- **Color:** negro `#000000`, blanco `#FFFFFF`, rojo chicha `#E61E1E`, verde estrella `#43FA1A` (neón: en CMYK pedir tinta directa fluorescente con muestrario), amarillo chispa `#FDE105`, cian `#03CBDE`, rosa `#F73F92`, tinta `#121317` solo gato chicha.
+- **Color:** negro `#000000`, blanco `#FFFFFF`, rojo chicha `#E61E1E`, verde estrella `#43FA1A` (neón: en CMYK pedir tinta directa fluorescente con muestrario), amarillo chispa `#FDE105`, cian `#03CBDE`, rosa `#F73F92`, tinta `#121317` solo gato chicha y mascotas.
 - **Espacio libre:** ancho de una estrella del rótulo por lado. Mínimos: horizontal 130 px/33 mm, apilado 90 px/23 mm, Lab horizontal 180 px/45 mm, Lab apilado 120 px/30 mm, avatar Lab 80 px.
 - **Evitar:** deformar, rotar, recolorear; brillos/degradados/biseles; destello de 16 puntas bajo 48 px o cualquier destello bajo 32 px; mezclar isotipo y compacto o versiones anteriores; logo sobre fotos recargadas sin zona lisa.
 - **Tipografía de apoyo [propuesta en el repo, por confirmar]:** Lexend para títulos/textos, JetBrains Mono para código/interfaz. Confirmar licencias al descargar.
+
+### Mascotas
+
+- **Misi [cerrado]:** el gato del isotipo con cuerpo, negro entero. *Misi*, «gato» en quechua. Curioso, descarado y de humor seco.
+- **Nalay [cerrado]:** el segundo gato, **Nala** en corto. De *yanallay*, «ensayar» o «probar» en quechua. Dibujado a plumón, con relleno blanco y la cola a tinta.
+- **Reparto [propuesta]:** Misi acompaña lo publicado (Suyu Misi); Nalay, lo que está en prueba (Suyu Misi Lab).
+- Van en el nivel Expresiva y no reemplazan al isotipo. Detalle en [`mascota.md`](mascota.md) y [`personaje.md`](personaje.md).
 
 ## 8. Merch
 
@@ -79,13 +88,15 @@ El manejo de merch vive en su propio documento: [`merch.md`](merch.md) (principi
 
 - **Inicio de juego / splash:** lockup apilado Core; animación de 2 s pendiente [cerrado en el repo].
 - **Tiendas (Steam/itch.io) y web:** lockup horizontal Core; iconos de `marca/05-iconos`.
-- **Repos y documentación:** Lab horizontal; avatar Lab en perfiles dev.
+- **Repos y documentación:** Lab horizontal; avatar Lab en perfiles dev. Nalay en devlogs y prototipos.
 - **Redes y stream:** avatar isotipo; Expresiva para anuncios y drops; Core para información.
 - **Merch y empaque:** sección 8; empaque con apilado.
 
 ## 10. Definición cerrada y próximos pasos
 
 Cerrado el 2026-12-25: arquitectura Suyu Misi / Lab, nombre y significado (*suyu* = destello, *misi* = gato), sistema visual Core/Expresiva, dirección de merch boxy heavyweight con variaciones sutiles y casacas, y cápsula héroe según modelos más vendidos.
+
+Cerrado el 2026-12-26: mascotas Misi y Nalay, con nombre y significado (*Nalay*, de *yanallay* = ensayar o probar).
 
 Próximos pasos de producción (no de definición):
 1. Confirmar tipografía de apoyo (Lexend + JetBrains Mono) y sus licencias.

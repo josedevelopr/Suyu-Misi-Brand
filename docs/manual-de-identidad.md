@@ -2,7 +2,7 @@
 
 ![Lámina de marca](presentacion.png)
 
-Documentos hermanos: [definición de marca](definicion-de-marca.md) (quiénes somos, actividad, tono) y [merch](merch.md) (líneas, cápsula héroe y lookbook). Este manual manda en el sistema visual.
+Documentos hermanos: [definición de marca](definicion-de-marca.md) (quiénes somos, actividad, tono), [merch](merch.md) (líneas, cápsula héroe y lookbook), [mascotas](mascota.md) (Misi y Nalay) y [hoja de personaje](personaje.md) (poses, emociones y movimientos). Este manual manda en el sistema visual.
 
 ## 1. Esencia
 
@@ -77,7 +77,7 @@ Por debajo de esas medidas, usa solo el símbolo. Son mínimos recomendados: haz
 | Amarillo chispa | `#FDE105` | 253, 225, 5 | negro |
 | Cian | `#03CBDE` | 3, 203, 222 | negro |
 | Rosa | `#F73F92` | 247, 63, 146 | negro |
-| Tinta (solo el gato chicha) | `#121317` | 18, 19, 23 | blanco |
+| Tinta (solo el gato chicha y las mascotas) | `#121317` | 18, 19, 23 | blanco |
 
 El verde neón no se reproduce en CMYK: pide una tinta directa fluorescente y elígela con un muestrario físico.
 
@@ -94,6 +94,20 @@ El verde neón no se reproduce en CMYK: pide una tinta directa fluorescente y el
 - **Rodillo y tiza:** `06-expresiva/`, en PNG transparente de 2048 px. Úsalas grandes para que se vea la textura.
 - **Ilustración eléctrica:** arte de campaña dibujado a mano, con proporciones propias. No sustituye al isotipo.
 
+### Mascotas
+
+![Misi y Nalay](nalay.png)
+
+| | Misi | Nalay (Nala) |
+|---|---|---|
+| Nombre | *Misi*: «gato» en quechua | De *yanallay*: «ensayar» o «probar» en quechua |
+| Trazo | Negro entero, plano | Línea a plumón, relleno blanco y cola negra |
+| Acompaña (propuesta) | Suyu Misi: lo publicado | Suyu Misi Lab: lo que está en prueba |
+| Archivos | `marca/07-mascota` | `marca/07-mascota/nalay` |
+
+- Los dos comparten la cabeza en M, la oreja mordida, el collar rojo con estrella verde y la cola que habla.
+- No sustituyen al isotipo ni van dentro de un lockup.
+
 ## 9. Evita
 - Deformar, rotar o recolorear el logo.
 - Añadir brillos, degradados o biseles.
@@ -105,7 +119,7 @@ El verde neón no se reproduce en CMYK: pide una tinta directa fluorescente y el
 Copia a la raíz del sitio los PNG, `favicon.ico` y `site.webmanifest` de `marca/05-iconos/`, y pega `head.html` dentro de `<head>`.
 
 ## 11. Nombres de archivo
-`suyu-misi-<pieza>-<variante>[-<ancho en px>].<ext>`, en minúsculas y sin tildes. Ejemplo: `suyu-misi-lockup-horizontal-negativo-800.png`. En `05-iconos/` se respetan los nombres que esperan navegadores y tiendas.
+`suyu-misi-<pieza>-<variante>[-<ancho en px>].<ext>`, en minúsculas y sin tildes. Ejemplo: `suyu-misi-lockup-horizontal-negativo-800.png`. Las mascotas usan `suyu-misi-mascota-*` para Misi y `suyu-misi-nalay-*` para Nalay. En `05-iconos/` se respetan los nombres que esperan navegadores y tiendas.
 
 ## 12. Pendiente
 - Confirmar la tipografía de apoyo.
